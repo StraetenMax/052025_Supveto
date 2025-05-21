@@ -23,7 +23,7 @@
     "del": "^6.1.1",
     "event-stream": "^4.0.1",
     "fresh": "^0.5.2",
-    "gulp": "^4.0.2",
+    "gulp": "^5.0.0",
     "gulp-connect": "^5.7.0",
     "gulp-group-css-media-queries": "^1.2.2",
     "gulp-htmlmin": "^5.0.1",
